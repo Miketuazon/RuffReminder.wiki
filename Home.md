@@ -3,7 +3,7 @@
 Welcome to the RuffReminder wiki!
 
 ## [Backend Routes]
-## [Feature List]
+## [Feature List] (https://github.com/Miketuazon/RuffReminder/wiki/Feature-List)
 ## [Schema]
 ## [User Stories]
 ## [Wireframes]
