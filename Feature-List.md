@@ -32,7 +32,7 @@
 - **Delete** an activity
   - Allow users to delete their activity 
 
-## Additional features
+## Additional features (to be implemented after!)
 ### Messenger 
 - **Implement** a chatroom feature
   - Allow users that are part of households that have multiple people caring for the pet.
